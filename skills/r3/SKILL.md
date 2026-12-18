@@ -114,6 +114,12 @@ change.
   note and gives the project a "desktop" badge; `touch` a "mobile" badge. Invalid values are refused
   with every problem named. The answer says what changed; open live and preview pages pick it up
   without a new release.
+- **Finish the page after going live.** When the search title or description is empty, or "works
+  on" is not tested, `r3_publish_live`'s answer ends with a short "Finish the page" note. Offer it
+  once: propose a title (up to 60 characters) and a description (120 to 160) from what the project
+  does, give the user the code scan's "works on" suggestion to confirm (keyboard only means a phone
+  visitor cannot play: offer touch controls), and mention the Start button's label (`Play`,
+  `Listen`). Set any of it only once the user agrees.
 - **`r3_preview_remove`** removes a project's preview link (every link to it stops working; a live
   project stays live), only when the user asks. A project whose preview link still works cannot
   be deleted: if the user wants it gone, the link goes first.
