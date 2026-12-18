@@ -41,6 +41,8 @@ passive, and the component's methods.
      (`KEY_DOWN`, `MOUSE_CLICK`, `TOUCH_START` … as the script's event), never from a
      `window` / `document` `addEventListener`: `CODE_PATTERNS.md` → *R3 input events, not DOM
      listeners*. An input R3 does not report is an `r3_bug_report`.
+   - Music: read `AUDIO_USAGE.md` → *What a song costs* before writing a song. For a game or a
+     busy song put drums (above all the hi-hat) on samples made with `r3_sound_create`.
    - `r3_blender_list` / `r3_blender_import` for real 3D models (a Blender model is one .blend
      the user uploaded; import it whole, or only the `meshes` you need), and `r3_image_list` /
      `r3_audio_list` for the account's own assets. Do not approximate a listed model out of
